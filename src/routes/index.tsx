@@ -27,17 +27,17 @@ import gallerySunset from "@/assets/gallery-sunset.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Njele Lodge — Boutique Lodge near Ndola, Zambia" },
+      { title: "Njele Country Park — Country Park & Lodge near Ndola, Zambia" },
       {
         name: "description",
         content:
-          "A peaceful boutique lodge near Ndola. Garden rooms, suites and family chalets from K1,450 per night, with breakfast, pool, WiFi and airport transfers.",
+          "A peaceful boutique country park and lodge near Ndola. Garden rooms, suites and family chalets from K1,450 per night, with breakfast, pool, WiFi and airport transfers.",
       },
-      { property: "og:title", content: "Njele Lodge — Boutique Lodge near Ndola, Zambia" },
+      { property: "og:title", content: "Njele Country Park — Country Park & Lodge near Ndola, Zambia" },
       {
         property: "og:description",
         content:
-          "Warm hospitality, leafy gardens and quiet nights just outside Ndola. Book your stay at Njele Lodge.",
+          "Warm hospitality, leafy gardens and quiet nights just outside Ndola. Book your stay at Njele Country Park.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
@@ -50,7 +50,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LodgingBusiness",
-          name: "Njele Lodge",
+          name: "Njele Country Park",
           telephone: "+260 97 3936455",
           address: {
             "@type": "PostalAddress",
