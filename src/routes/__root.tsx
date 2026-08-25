@@ -77,13 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Njele Lodge — Boutique Lodge near Ndola, Zambia" },
+      { title: "Njele Country Park — Boutique Lodge near Ndola, Zambia" },
       {
         name: "description",
         content:
-          "Njele Lodge is a warm boutique lodge near Ndola, Zambia, with garden rooms, a pool, breakfast included and peaceful surroundings.",
+          "Njele Country Park is a warm boutique lodge near Ndola, Zambia, with garden rooms, a pool, breakfast included and peaceful surroundings.",
       },
-      { property: "og:site_name", content: "Njele Lodge" },
+      { property: "og:site_name", content: "Njele Country Park" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
