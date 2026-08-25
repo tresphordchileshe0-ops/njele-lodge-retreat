@@ -101,7 +101,7 @@ const amenities = [
 ];
 
 const gallery = [
-  { src: galleryPool, alt: "Swimming pool surrounded by loungers at Njele Lodge" },
+  { src: galleryPool, alt: "Swimming pool surrounded by loungers at Njele Country Park" },
   { src: galleryGarden, alt: "Stone pathway through the lodge gardens" },
   { src: galleryBreakfast, alt: "Breakfast served on the lodge terrace" },
   { src: gallerySunset, alt: "Sunset over the bush near Ndola" },
@@ -165,7 +165,7 @@ function Home() {
       <section className="relative isolate flex min-h-screen items-center justify-center overflow-hidden">
         <img
           src={hero}
-          alt="Njele Lodge at golden hour with thatched roofs and green trees"
+          alt="Njele Country Park at golden hour with thatched roofs and green trees"
           width={1920}
           height={1088}
           className="absolute inset-0 -z-10 h-full w-full scale-105 object-cover"
@@ -176,7 +176,7 @@ function Home() {
             Ndola · Zambia
           </p>
           <h1 className="font-display mt-8 text-5xl font-light leading-[1.05] tracking-tight text-primary-foreground sm:text-7xl md:text-8xl">
-            Njele Lodge
+            Njele Country Park
           </h1>
           <p className="mx-auto mt-8 max-w-lg text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
             Boutique rooms, leafy gardens and unhurried mornings — a few minutes from
@@ -202,7 +202,7 @@ function Home() {
           </div>
           <div className="space-y-6 text-[0.975rem] leading-[1.85] text-muted-foreground">
             <p>
-              Njele Lodge began as a family home on the edge of Ndola, shaded by old msasa
+              Njele Country Park began as a family home on the edge of Ndola, shaded by old msasa
               trees and surrounded by two hectares of garden. Over the years it grew into a
               small lodge — but the feeling never changed.
             </p>
@@ -473,7 +473,7 @@ function Home() {
           </div>
         </div>
         <p className="mx-auto mt-14 max-w-7xl px-6 text-xs text-primary-foreground/50">
-          © {new Date().getFullYear()} Njele Lodge. All rights reserved.
+          © {new Date().getFullYear()} Njele Country Park. All rights reserved.
         </p>
       </footer>
     </main>
