@@ -48,7 +48,7 @@ export const Route = createFileRoute("/")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "Lodging Business".replace(" ", ""),
+          "@type": "LodgingBusiness",
           name: "Njele Lodge",
           telephone: "+260 97 3936455",
           address: {
